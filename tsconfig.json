@@ -4,7 +4,6 @@
     "lib": ["ESNext"],
     "types": ["vite/client", "node"],
     "skipLibCheck": true,
-    "esModuleInterop": false,
     "allowSyntheticDefaultImports": true,
     "strict": true,
     "forceConsistentCasingInFileNames": true,
@@ -13,7 +12,8 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
-    "baseUrl": "./"
+    "rootDir": "./src",
+    "outDir": "./dist"
   },
   "include": ["./src"],
   "exclude": ["node_modules"]

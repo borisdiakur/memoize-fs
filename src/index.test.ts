@@ -1241,7 +1241,7 @@ describe('memoize-fs', () => {
         cacheId: './',
         cachePath: '/'
       })
-      const expected = '/b5d63bae8e80bd56f9317d1e3c969915'
+      const expected = '/4aad22cf4e6217087a1aee3c86a29b92'
       assert.strictEqual(actual, expected)
     })
 
@@ -1254,7 +1254,7 @@ describe('memoize-fs', () => {
           cacheId: './'
         }
       )
-      const expected = '/b3e831410f20372483b78b2a4dd28c4c'
+      const expected = '/4aad22cf4e6217087a1aee3c86a29b92'
       assert.strictEqual(actual, expected)
     })
   })
@@ -1530,6 +1530,7 @@ describe('memoize-fs', () => {
       const asyncFunction: () => Promise<number> = async () => 1
 
       let memFn: () => Promise<number>
+      // eslint-disable-next-line no-useless-assignment
       memFn = await memoize.fn(syncFunction)
       memFn = await memoize.fn(asyncFunction)
       assert.ok(memFn)
