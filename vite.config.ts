@@ -4,12 +4,14 @@ import typescript from '@rollup/plugin-typescript'
 import path from 'path'
 import { readdirSync } from 'fs'
 
-const nodeModules = readdirSync(path.resolve(__dirname, 'node_modules'))
+const nodeModules = readdirSync(
+  path.resolve(import.meta.dirname, 'node_modules')
+)
 
 export default defineConfig({
   build: {
     lib: {
-      entry: path.resolve(__dirname, 'src/index.ts'),
+      entry: path.resolve(import.meta.dirname, 'src/index.ts'),
       fileName: 'index',
       formats: ['es']
     },
