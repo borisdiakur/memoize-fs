@@ -1,3 +1,6 @@
+### 4.1.2 (2026-12-05)
+* deps: bumpted meriyah from v4 to v7
+
 ### 4.1.1 (2024-12-20)
 * build: fix build
 
